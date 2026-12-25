@@ -1000,3 +1000,248 @@
   year: 2024
   reason: earlier version of 10.5194/tc-19-6965-2025 (already listed)
   reviewed: '2026-10-24'
+- doi: 10.5194/egusphere-2026-1081
+  title: 'Joint Bayesian Calibration of Frontal Ablation and Surface Mass Balance in Global Glacier Models'
+  year: 2026
+  reason: preprint of 10.5194/gmd-19-11389-2026 (already listed)
+  reviewed: '2026-12-25'
+- doi: 10.5194/egusphere-2026-788
+  title: 'Observational data provide valuable insights for glacier thickness reconstruction in High Mountain Asia'
+  year: 2026
+  reason: preprint of 10.5194/tc-20-6401-2026 (already listed)
+  reviewed: '2026-12-25'
+- doi: 10.5194/essd-2026-576
+  title: 'Updating the ESA Earth System Model for Future Gravity Mission Simulation Studies: ESA ESM 3.0'
+  year: 2026
+  reason: preprint of 10.5194/essd-18-9553-2026 (already listed)
+  reviewed: '2026-12-25'
+- doi: 10.48550/arxiv.2410.05080
+  title: 'ScienceAgentBench: Toward Rigorous Assessment of Language Agents for Data-Driven Scientific Discovery'
+  year: 2025
+  reason: borderline, not counted
+  reviewed: '2026-12-25'
+- doi: 10.1017/jog.2026.10147
+  title: Modelling accumulation of a high-altitude Himalayan glacier
+  year: 2026
+  reason: compares parameter values of glacier models, does not use OGGM
+  reviewed: '2026-12-25'
+- doi: 10.22541/essoar.176798022.26204512/v1
+  title: 'Borrowing strength: a hierarchical glacier reanalysis through a robust particle filter'
+  year: 2026
+  reason: full text not readable; not ticked in review
+  reviewed: '2026-12-25'
+- doi: 10.1016/j.rsase.2026.102389
+  title: 'Remote sensing-based estimation of Gangotri Glacier dynamics using fully distributed inversion approach: Evidence of accelerated mass loss and ice thinning'
+  year: 2026
+  reason: cites OGGM, does not use it
+  reviewed: '2026-12-25'
+- doi: 10.1017/jog.2026.10148
+  title: A dramatic 800-m retreat of a lake-terminating glacier on the Tibetan Plateau during 2014–2015, caused by glacier calving
+  year: 2026
+  reason: mentions OGGM, does not use it
+  reviewed: '2026-12-25'
+- doi: 10.3724/j.issn.1000-3045.20260402005
+  title: Simulation and projection of glaciers and their runoff in Xinjiang based on TGSGS
+  year: 2026
+  reason: uses a different simulator (TGSGS)
+  reviewed: '2026-12-25'
+- doi: 10.5194/egusphere-2026-2069
+  title: Quantifying the Role of Parametric Uncertainty in Projections of Large-Scale Glacier Change
+  year: 2026
+  reason: cites OGGM, does not use it
+  reviewed: '2026-12-25'
+- doi: 10.1029/2022gl100363
+  title: 'Sensitivity of Glaciers in the European Alps to Anthropogenic Atmospheric Forcings: Case Study of the Argentière Glacier'
+  year: 2023
+  reason: full text not readable; unlikely from title or abstract
+  reviewed: '2026-12-25'
+- doi: 10.1002/hyp.14145
+  title: Quantifying ice storage in upper Indus river basin using ground‐penetrating radar measurements and glacier bed topography model version 2
+  year: 2021
+  reason: uses GlabTop2
+  reviewed: '2026-12-25'
+- doi: 10.3929/ethz-b-000471073
+  title: Combined climate-ice flow modelling of the Alpine Ice Field during the Last Glacial Maximum
+  year: 2021
+  reason: thesis using PISM
+  reviewed: '2026-12-25'
+- doi: 10.1017/jog.2025.10112
+  title: Monitoring glacier evolution and assessing glacial lake outburst flood (GLOF) susceptibility in the Bolivian Andes
+  year: 2025
+  reason: cites OGGM, does not use it
+  reviewed: '2026-12-25'
+- doi: null
+  title: 'Modélisation hydrologique distribuée du Rhône: Intégration d''un module de dynamique glaciaire dans J2000-Rhône'
+  year: 2024
+  reason: full text not readable; not ticked in review
+  reviewed: '2026-12-25'
+- doi: 10.21248/gups.88343
+  title: Large-scale analyses of terrestrial water storage and streamflow variations with a focus on the impact of glaciers
+  year: 2024
+  reason: thesis (theses are listed by hand on the page)
+  reviewed: '2026-12-25'
+- doi: 10.70675/7245c297z2fa7z4aacz967fz54495c1aa0c4
+  title: 'Impact of the debris cover on High Mountain Asia glacier mass balances : a multi-scale approach'
+  year: 2018
+  reason: thesis; unlikely from title or abstract
+  reviewed: '2026-12-25'
+- doi: 10.70675/62e92aa0z8d26z49b2zb25bza8d50e74703b
+  title: Quantification of mountain glaciers surface mass balance at regional scale from optical satellite images
+  year: 2019
+  reason: thesis; unlikely from title or abstract
+  reviewed: '2026-12-25'
+- doi: null
+  title: 'Response time sensitivity of glaciers using the open global glacier model: from idealised experiments to an estimate for alpine glaciers'
+  year: 2020
+  reason: thesis, listed by hand on the page (Schuster, 2020)
+  reviewed: '2026-12-25'
+- doi: null
+  title: Analysis of a paleoglacier reconstruction model for valley glaciers of the Wind River Range, Wyoming
+  year: 2019
+  reason: thesis; unlikely from title or abstract
+  reviewed: '2026-12-25'
+- doi: null
+  title: 'Les nucléides cosmogéniques in situ (3He, 21Ne, 10Be, 26Al) : des géo/chrono-mètres pour déchiffrer la Terre'
+  year: 2021
+  reason: full text not readable; unlikely from title or abstract
+  reviewed: '2026-12-25'
+- doi: 10.5194/tc-2020-294-sc1
+  title: Existing implementation of the Kienholz et al 2014 algorithm
+  year: 2020
+  reason: discussion comment, not a paper
+  reviewed: '2026-12-25'
+- doi: 10.7302/6223
+  title: A Study on the Atmospheric, Cryospheric, and Hydrologic Processes Governing the Evolution of Regional Hydroclimates
+  year: 2022
+  reason: thesis, listed by hand on the page
+  reviewed: '2026-12-25'
+- doi: 10.5281/zenodo.7946883
+  title: 'On Thin Ice: The future of glacial runoff in La Paz, Bolivia'
+  year: 2023
+  reason: thesis, listed by hand on the page (Arndt, 2023)
+  reviewed: '2026-12-25'
+- doi: 10.21203/rs.3.rs-3130900/v1
+  title: In-situ measurements reveal significant differences in energy and mass-balance components on monsoon- and westerlies-dominated glaciers in High Mountain Asia
+  year: 2023
+  reason: uses OGGM, but an old preprint (2023) unlikely to be published
+  reviewed: '2026-12-25'
+- doi: 10.22541/essoar.174060511.10525288/v1
+  title: Weekly snow cover time series reveal potential biases in observed and modeled estimates of glacier change
+  year: 2025
+  reason: preprint of 10.1029/2025gl115523 (already listed)
+  reviewed: '2026-12-25'
+- doi: 10.48550/arxiv.2601.07738
+  title: Explaining the discrepancy in the Chandler period and the prediction of the changes in the Earths rotation dynamics
+  year: 2026
+  reason: cites OGGM, does not use it
+  reviewed: '2026-12-25'
+- doi: 10.5194/tc-20-6839-2026
+  title: Combining geodetic data and summer MODIS albedo anomalies for annual glacier mass balance estimation
+  year: 2026
+  reason: cites OGGM, does not use it
+  reviewed: '2026-12-25'
+- doi: 10.3990/1.9789036571739
+  title: 'AI''s Eyes on Ice : Large-Scale Glacier Mapping and Surface Mass Balance Modelling with Earth Observation and Deep Learning'
+  year: 2026
+  reason: thesis; compares with published error values only
+  reviewed: '2026-12-25'
+- doi: 10.5194/tc-20-7447-2026
+  title: 'A new glacier inventory for the Karakoram (and adjacent high-mountain regions) from ZY-3 and Sentinel-2: mapping challenges and analysis of glacier morphology and debris patterns'
+  year: 2026
+  reason: cites OGGM, does not use it
+  reviewed: '2026-12-25'
+- doi: 10.25593/open-fau-3392
+  title: 'Revealing the Hidden Landscape Beneath Patagonian Glaciers: Implications for Glacier Stability and Retreat from Airborne Ground Penetrating Radar'
+  year: 2026
+  reason: thesis; cites only
+  reviewed: '2026-12-25'
+- doi: 10.5194/egusphere-2026-6009
+  title: Deriving Distributed Mass Balance Patterns of Swiss Glaciers from Remote Sensing Data
+  year: 2026
+  reason: cites OGGM, does not use it
+  reviewed: '2026-12-25'
+- doi: 10.1016/j.catena.2026.110783
+  title: 'Rethinking the attribution of deep soil salinization to glacial runoff: comment on He et al. (Catena 273, 110431)'
+  year: 2026
+  reason: full text not readable; unlikely from title or abstract
+  reviewed: '2026-12-25'
+- doi: 10.3389/feart.2026.1950767
+  title: Evaluation of reanalysis datasets for studying high-elevation meteorological conditions in the Langtang Catchment, Nepal
+  year: 2026
+  reason: mentions OGGM, does not use it
+  reviewed: '2026-12-25'
+- doi: null
+  title: Modelling the mass balance of glaciers in Norway using temperature-index and machine learning techniques
+  year: 2025
+  reason: thesis (theses are listed by hand on the page)
+  reviewed: '2026-12-25'
+- doi: null
+  title: Glacier Surge Dynamics in a Warming Arctic
+  year: 2026
+  reason: thesis; unlikely from title or abstract
+  reviewed: '2026-12-25'
+- doi: null
+  title: 'Glacier changes in the Lyngen Peninsula: the role of climate forcing, topography, and methodological approaches'
+  year: 2026
+  reason: thesis, listed by hand on the page
+  reviewed: '2026-12-25'
+- doi: 10.5194/egusphere-2026-6014
+  title: 'Review article: Synthesizing data assimilation for snow, glaciers, and permafrost'
+  year: 2026
+  reason: mentions OGGM, does not use it
+  reviewed: '2026-12-25'
+- doi: 10.1017/jog.2026.10232
+  title: Snowline-based calibration constrains projections of Indus glacier water resources in the 21st century
+  year: 2026
+  reason: borderline, not counted (GloGEM; only compares with published OGGM projections)
+  reviewed: '2026-12-25'
+- doi: 10.1016/j.cageo.2026.106331
+  title: 'Glacier Lineation and Ice Margin Analysis Toolkit (GLIMAT): A QGIS plugin for glacier and ice sheet model validation using geomorphological data'
+  year: 2026
+  reason: full text not readable; unlikely from title or abstract
+  reviewed: '2026-12-25'
+- doi: null
+  title: Multiscale couplings for the simulation of natural phenomena
+  year: 2026
+  reason: full text not readable; unlikely from title or abstract
+  reviewed: '2026-12-25'
+- doi: 10.48550/arxiv.2612.01539
+  title: Bayesian learning and data assimilation with differentiable glacier mass-balance models
+  year: 2026
+  reason: mentions OGGM, does not use it
+  reviewed: '2026-12-25'
+- doi: 10.5194/essd-2026-980
+  title: A synchronized observational dataset of daytime air temperature and dew-point environmental lapse rates across the European Alps (2015–2025)
+  year: 2026
+  reason: mentions OGGM, does not use it
+  reviewed: '2026-12-25'
+- doi: 10.5194/egusphere-2026-7541
+  title: An evaluation of human-influence on global mountain glaciers relative to the climate of the preindustrial millennium
+  year: 2026
+  reason: borderline, not counted
+  reviewed: '2026-12-25'
+- doi: 10.31223/x5k53j
+  title: Glacier thickness and basal sliding with uncertainty from a deep generative model
+  year: 2026
+  reason: cites OGGM, does not use it
+  reviewed: '2026-12-25'
+- doi: 10.1016/j.susgeo.2026.100043
+  title: 'Remote sensing constraints on glacier retreat and downstream hydrology in High Mountain Asia: A critical review'
+  year: 2026
+  reason: full text not readable; unlikely from title or abstract
+  reviewed: '2026-12-25'
+- doi: 10.31223/x5nv7k
+  title: 'HydroClaw: A Method Hypergraph for Reproducible Hydrological Research with Language-Model Agents'
+  year: 2026
+  reason: borderline, not counted
+  reviewed: '2026-12-25'
+- doi: 10.5194/egusphere-2025-5779
+  title: Combining geodetic data and summer MODIS albedo anomalies for annual glacier mass balance estimation
+  year: 2026
+  reason: preprint of 10.5194/tc-20-6839-2026 (cites only)
+  reviewed: '2026-12-25'
+- doi: 10.5194/egusphere-2025-1614
+  title: 'Understanding the Gangotri glacier dynamics: Implications from a fully distributed inversion of equivalent water-volume change'
+  year: 2025
+  reason: earlier version of 10.1016/j.rsase.2026.102389 (cites only)
+  reviewed: '2026-12-25'
