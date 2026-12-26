@@ -74,7 +74,7 @@
 - title: Contribution of avalanches to glacier mass balance (CAIRN)
   pi: Marin Kneib
   dates: 2023-2024
-  institution: Institut des Geosciences de l'Environnement (IGE, GRenoble, Framce), University of Innsbruck (Austria)
+  institution: Institut des Geosciences de l'Environnement (IGE, Grenoble, France), University of Innsbruck (Austria)
   funder: Swiss National Science Foundation
   url:
   visible: true
@@ -95,18 +95,18 @@
   url: https://www.uibk.ac.at/acinn/research/ice-and-climate/projects/scaling_regional_sea_level_changes.html.en
   visible: true
 
-- title: A digital twin component for glaciers (DTCG)
+- title: DTC-Glaciers - A Digital Twin Component for Glaciers
   pi: Fabien Maussion
-  dates: 2024-2025
+  dates: 2025-2026
   institution: University of Bristol
   funder: European Space Agency (ESA)
-  url:
+  url: https://dtcglaciers.org
   visible: true
 
 - title: "Projecting Sea-Level Rise: from Ice Sheets to Local Implications (PROTECT)"
-  pi: Ben Marzeion (co-lead of WP on glaciers, with Frank Paul)
+  pi: Gaël Durand, Ben Marzeion (co-lead of WP on glaciers, with Frank Paul; collaborator Nicolas Champollion)
   dates: 2020-2025
-  institution: Universität Bremen
+  institution: Institut des Géosciences de l'Environnement (IGE), Universität Bremen
   funder: H2020
   url: https://protect-slr.eu/
   visible: true
@@ -152,18 +152,138 @@
   url: https://anr.fr/Projet-ANR-22-CE01-0004
   visible: true
 
-- title: "Projecting Sea-Level Rise: from Ice Sheets to Local Implications - PROTECT"
-  pi: Gaël Durand, Ben Marzeion (collaborator Nicolas Champollion)
-  dates: 2021-2025
-  institution: Institut des Géosciences de l'Environnement (IGE), Universität Bremen
-  funder: H2020 Europe
-  url: https://protect-slr.eu/
-  visible: true
-
 - title: Evolution des glaciers dans la région de l'Everest durant l'Holocene - EVERESTH
-  pi: Vicent Jomelli (collaborator Nicolas Champollion)
+  pi: Vincent Jomelli (collaborator Nicolas Champollion)
   dates: 2024-2026
   institution: Centre de recherche et d'enseignement des géosciences de l'environnement (CEREGE), Institut des Géosciences de l'Environnement (IGE)
   funder: CNRS INSU
   url:
+  visible: true
+
+- title: "OGGM-Next - A Future-Proof Glacier Modelling Platform for the Decade of Action in Cryospheric Sciences"
+  pi: Fabien Maussion
+  dates: 2026-2027
+  institution: University of Bristol
+  funder: UKRI - Research Software Maintenance Fund (Software Sustainability Institute)
+  url: https://oggm.org/2026/03/23/oggm-next/
+  visible: true
+
+- title: "LIQUIDICE - Linking and quantifying the impacts of climate change on inland ice, snow cover, and permafrost on water resources and society in vulnerable regions"
+  pi: Fabien Maussion (Co-I)
+  dates: 2025-2029
+  institution: University of Bristol, Institute of Geophysics Polish Academy of Sciences (coordinator)
+  funder: Horizon Europe
+  url: https://cordis.europa.eu/project/id/101184962
+  visible: true
+
+- title: "Modelling glacier length changes in Alps on the base of tree-ring based temperature reconstructions for the last 2500 years"
+  pi: Kurt Nicolussi, Fabien Maussion
+  dates: 2018-2021
+  institution: University of Innsbruck
+  funder: University of Innsbruck
+  url: https://www.uibk.ac.at/en/acinn/research/ice-and-climate/projects/modelling-glacier-length-changes/
+  visible: true
+
+- title: "Glaciers on the Cloud - OGGM-Edu"
+  pi: Fabien Maussion
+  dates: 2019-2020
+  institution: University of Innsbruck
+  funder: University of Innsbruck
+  url: https://edu.oggm.org
+  visible: true
+
+- title: "The Upper Grindelwald Glacier as indicator for Holocene climate variability"
+  pi: Fabien Maussion
+  dates: 2018-2019
+  institution: University of Innsbruck
+  funder: Tiroler Wissenschaftsförderung (TWF)
+  url: https://www.uibk.ac.at/en/acinn/research/ice-and-climate/projects/holocene-climate-variability/
+  visible: true
+
+- title: "Exceptional regional observations drive deglaciation models"
+  pi: Lea Hartl
+  dates: 2026-2029
+  institution: Austrian Academy of Sciences (ÖAW)
+  funder: Austrian Science Fund (FWF)
+  url: https://fwf.ac.at/forschungsradar/10.55776/PAT2089925
+  visible: true
+
+- title: "Chronologie et causes des fluctuations glaciaires en Himalaya (CIME)"
+  pi: Vincent Jomelli
+  dates: 2026-2030
+  institution: CEREGE, CNRS
+  funder: ANR
+  url: https://anr.fr/Projet-ANR-25-CE01-4408
+  visible: true
+
+- title: "NERC-NSF-GEO - Investigating Peatland Initiation in Retreating Glacier Environments"
+  pi: Louise Farquharson
+  dates: 2026-2029
+  institution: University of Alaska Fairbanks
+  funder: National Science Foundation (NSF)
+  url: https://www.nsf.gov/awardsearch/showAward?AWD_ID=2616076
+  visible: true
+
+- title: "Increasing air pollution and its impact on regional water security and climate adaptation in the Himalayas"
+  pi: Chandan Sarangi
+  dates: 2026-2028
+  institution: Indian Institute of Technology Madras
+  funder: Asia-Pacific Network for Global Change Research (APN)
+  url: https://doi.org/10.30852/p.37531
+  visible: true
+
+- title: "Attribution of industrial-era glacier retreat, globally and in the high northern latitudes"
+  pi: Gerard Roe
+  dates: 2023-2027
+  institution: University of Washington
+  funder: National Science Foundation (NSF)
+  url: https://www.nsf.gov/awardsearch/showAward?AWD_ID=2314212
+  visible: true
+
+- title: "GLobal glacIer maSs balance prediction on SeAsonal and DEcadal scale (GLISSADE)"
+  pi: Kristian Förster
+  dates: 2018-2023
+  institution: Leibniz Universität Hannover
+  funder: Deutsche Forschungsgemeinschaft (DFG)
+  url: https://gepris.dfg.de/gepris/projekt/416069075?language=en
+  visible: true
+
+- title: "RETRACE - Revisiting Anthropogenic Drivers of 20th-Century Glacier Loss"
+  pi: Fabien Maussion
+  dates: 2026-2027
+  institution: University of Bristol
+  funder: University of Bristol (University Research Fellowship)
+  url:
+  visible: true
+
+- title: "Global Land Ice Assessment for Climate Impacts and Enhanced Reconstruction (GLACIER)"
+  pi: Kara Lamantia
+  dates: 2027-2029
+  institution: University of Bristol
+  funder: Horizon Europe - Marie Skłodowska-Curie Actions
+  url: https://cordis.europa.eu/project/id/101276947
+  visible: true
+
+- title: "Global glacier health monitoring to enhance projections of glacier change"
+  pi: Kara Lamantia
+  dates: 2026-2027
+  institution: University of Bristol
+  funder: Royal Society (Newton International Fellowship)
+  url: https://research-information.bris.ac.uk/en/projects/global-glacier-health-monitoring-to-enhance-projections-of-glacie/
+  visible: true
+
+- title: "Towards a Universal Calving Model for Arctic Glaciers (TUMA)"
+  pi: Tian Li
+  dates: 2025-2028
+  institution: University of Bristol
+  funder: Leverhulme Trust (Early Career Fellowship)
+  url: https://media.leverhulme.ac.uk/feature/tian-li
+  visible: true
+
+- title: "ICE³ - Modelling the global multi-century evolution of glacier ICE in 3D"
+  pi: Harry Zekollari
+  dates: 2023-2028
+  institution: Vrije Universiteit Brussel
+  funder: European Research Council (ERC), Research Foundation Flanders (FWO)
+  url: https://cordis.europa.eu/project/id/101115565
   visible: true

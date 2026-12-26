@@ -5,30 +5,35 @@
       journal: Research Square [preprint]
       doi: 10.21203/rs.3.rs-3389408/v1
       year: 2023
+    - title: "Robust attribution of global industrial-era glacier mass loss to anthropogenic climate change"
+      authors: Berdahl, M., Christian, J. E., and Roe, G. H.
+      journal: EGUsphere [preprint]
+      doi: 10.5194/egusphere-2026-3164
+      year: 2026
+    - title: "The use of multi-source cryospheric datasets to improve the simulation of future icemelt contribution to streamflow in large glaciarized basins"
+      authors: Champagne, O., Branger, F., Lemoine, A., Bolibar, J., Mimeau, L., Delaygue, G., Gouttevin, I., Cauvy-Fraunié, S., and Condom, T.
+      journal: EGUsphere [preprint]
+      doi: 10.5194/egusphere-2026-3523
+      year: 2026
     - title: "Validation of high-resolution ICON-LES in complex terrain using observations from two HEFEX field campaigns"
       authors: Georgi, A., Schlagbauer, L., Flacké Haualand, K., Springer, M., Nicholson, L., and Sauter, T.
       journal: EGUsphere [preprint]
       doi: 10.5194/egusphere-2026-3922
+      year: 2026
+    - title: "Modeling marine- and lake-terminated glaciers on GPUs with physics-informed machine learning (IGM v3.3.0)"
+      authors: Gregov, T., Rosier, S. H. R., Leger, T. P. M., Finley, B. D., Vieli, A., and Jouvet, G.
+      journal: EGUsphere [preprint]
+      doi: 10.5194/egusphere-2026-7096
       year: 2026
     - title: "Concepts and capabilities of the Instructed Glacier Model"
       authors: Jouvet, G., Cook, S., Cordonnier, G., Finley, B., Henz, A., Herrmann, O., Maussion, F., Mey, J., Scherler, D., and Welty, E.
       journal: EarthArXiv [preprint]
       doi: 10.31223/x5t99c
       year: 2024
-    - title: "Updating the ESA Earth System Model for Future Gravity Mission Simulation Studies: ESA ESM 3.0"
-      authors: Shihora, L., Jensen, L., Boergens, E., Klemann, V., Dill, R., Sasgen, I., Wouters, B., Schlaak, M., Sauber-Rosenberg, J., Han, S-C., Tanaka, Y., Braitenberg, C., Javed, M. T., Maurizio, G., Lecomte, H., Babeyko, A., Hovius, N., and Dobslaw, H.
-      journal: Earth System Science Data Discussions [preprint]
-      doi: 10.5194/essd-2026-576
-      year: 2026
-    - title: "Observational data provide valuable insights for glacier thickness reconstruction in High Mountain Asia"
-      authors: Smith, G. M. A., Goldberg, D. N., Jouvet, G., Maddison, J. R., and Pritchard, H. D.
-      journal: EGUsphere [preprint]
-      doi: 10.5194/egusphere-2026-788
-      year: 2026
-    - title: "Joint Bayesian Calibration of Frontal Ablation and Surface Mass Balance in Global Glacier Models"
-      authors: Yang, R., Ultee, L., Aalstad, K., Debolskiy, M. V., Hock, R., Schmitt, P., Rounce, D., and Li, T.
-      journal: EGUsphere [preprint]
-      doi: 10.5194/egusphere-2026-1081
+    - title: "A Novel Coupling Framework for Integrated Glacier–Hydrology Modeling in Data-Scarce Catchments"
+      authors: Rafipour-Langeroudi, M., and Torabi Haghighi, A.
+      journal: SSRN [preprint]
+      doi: 10.2139/ssrn.6210550
       year: 2026
 
 - category: "2026"
@@ -83,6 +88,11 @@
       journal: Research in Cold and Arid Regions
       doi: 10.1016/j.rcar.2026.04.005
       year: 2026
+    - title: "South-facing glaciers melt less but lose more: a precipitation phase paradox"
+      authors: Liu, S., Afzal, M. M., Yao, T., Nadeem, A. A., Xie, F., Luo, Y., Liu, Q., Wang, X., and Shen, Y.
+      journal: Science Bulletin
+      doi: 10.1016/j.scib.2026.12.016
+      year: 2026
     - title: "AutoICE: An automated tool for estimating ice thickness and volume of glaciers in mountain regions"
       authors: Navinkumar, P., and Ramsankaran, R.
       journal: Environmental Modelling & Software
@@ -103,10 +113,20 @@
       journal: The Cryosphere
       doi: 10.5194/tc-20-875-2026
       year: 2026
+    - title: "Updating the ESA Earth System Model for future gravity mission simulation studies: ESA ESM 3.0"
+      authors: Shihora, L., Jensen, L., Boergens, E., Klemann, V., Dill, R., Sasgen, I., Wouters, B., Schlaak, M., Sauber, J., Han, S-C., Tanaka, Y., Braitenberg, C., Javed, M. T., Maurizio, G., Lecomte, H., Babeyko, A., Hovius, N., and Dobslaw, H.
+      journal: Earth System Science Data
+      doi: 10.5194/essd-18-9553-2026
+      year: 2026
     - title: "Glacier changes in Langtang Catchment, Central Nepalese Himalaya from the Little Ice Age (∼1815 CE) to 2023 CE"
       authors: Silwal, G., Davies, B., Carr, J. R., King, O., Buzzard, S., Carrivick, J. L., and Baral, P.
       journal: Global and Planetary Change
       doi: 10.1016/j.gloplacha.2026.105555
+      year: 2026
+    - title: "Observational data and neural network-accelerated modelling provide valuable insights for glacier thickness reconstruction in High Mountain Asia"
+      authors: Smith, G. M. A., Goldberg, D. N., Jouvet, G., Maddison, J. R., and Pritchard, H. D.
+      journal: The Cryosphere
+      doi: 10.5194/tc-20-6401-2026
       year: 2026
     - title: "Climate warming-induced glacier mass loss driving peak runoff variability and cryosphere service value decline"
       authors: Sun, J., Chang, J., Guo, A., Wang, Y., Li, Z., Zhai, D., Wang, P., and Wang, J.
@@ -117,6 +137,11 @@
       authors: Švinka, L., Lamsters, K., Karušs, J., Džeriņš, P., and Ješkins, J.
       journal: The Cryosphere
       doi: 10.5194/tc-20-5025-2026
+      year: 2026
+    - title: "Glacier Volume Changes Across the Greater Caucasus Between 1960 and 2025"
+      authors: Tielidze, L. G., Li, Y., Kumladze, R. M., Yang, W., and Mackintosh, A. N.
+      journal: Remote Sensing
+      doi: 10.3390/rs18203611
       year: 2026
     - title: "Projections of 21st-century glacier change in Alaska’s national parks calibrated against spatially distributed elevation change observations"
       authors: Tober, B. S., Rounce, D. R., Brinkerhoff, D. J., Loso, M. G., Schmitt, P., and Maussion, F.
@@ -138,6 +163,11 @@
       journal: Global and Planetary Change
       doi: 10.1016/j.gloplacha.2026.105436
       year: 2026
+    - title: "Alaskan Glaciers in a Warming Climate"
+      authors: Wells, A. W., Rounce, D. R., and Tober, B. S.
+      journal: Earth's Future
+      doi: 10.1029/2026ef009035
+      year: 2026
     - title: "Warming-driven runoff increase and shifted seasonality in the glacierized Hotan Basin in Central Asia"
       authors: Xu, X., Wang, W., and Zhou, P.
       journal: Global and Planetary Change
@@ -148,10 +178,20 @@
       journal: Communications Earth & Environment
       doi: 10.1038/s43247-026-03391-5
       year: 2026
+    - title: "Joint Bayesian calibration of frontal ablation and climatic mass balance in global glacier models (PyGEM-OGGM-SERMeQ v1.0)"
+      authors: Yang, R., Ultee, L., Aalstad, K., Debolskiy, M. V., Hock, R., Schmitt, P., Rounce, D., and Li, T.
+      journal: Geoscientific Model Development
+      doi: 10.5194/gmd-19-11389-2026
+      year: 2026
     - title: "Climate change-driven runoff variations in alpine catchments: Quantitative attribution using three innovative methods coupled with cryospheric processes"
       authors: Yin, Z., Fang, C., Shan, J., Chen, Z., Zhu, R., and Feng, Q.
       journal: Journal of Hydrology
       doi: 10.1016/j.jhydrol.2026.135566
+      year: 2026
+    - title: "From Hazard to Resource: A Screening-Level Assessment of Glacial Lake Hydropower Potential and Development Suitability in the Poiqu River Basin, Central Himalaya"
+      authors: Zhu, J., Zheng, G., Zhang, G., Chen, W., Zhong, Y., Allen, S., Li, D., Yuan, Y., Zhong, Y., Wang, S., Bu, X., and Stoffel, M.
+      journal: Water Resources Research
+      doi: 10.1029/2025wr041374
       year: 2026
 
 - category: "2025"
@@ -220,6 +260,11 @@
       authors: Henz, A., Reinthaler, J., Nussbaumer, S. U., Leger, T. P. M., Kamleitner, S., Jouvet, G., and Vieli, A.
       journal: The Cryosphere
       doi: 10.5194/tc-19-5913-2025
+      year: 2025
+    - title: "A Kalman filter-based framework for assimilating remote sensing observations into a surface mass balance model"
+      authors: Herrmann, O., Groos, A. R., Tabone, I., Jouvet, G., and Fürst, J. J.
+      journal: Annals of Glaciology
+      doi: 10.1017/aog.2025.10020
       year: 2025
     - title: "Projected evolution of the Qiyi Glacier in the Qilian Mountains using the PyGEM with the calibration of glaciological mass balance"
       authors: Huo, Y., Chen, A., Wang, N., Wu, Y., Wang, W, Zhao, H., and Bai, S.
